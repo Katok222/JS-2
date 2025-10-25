@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управление вкладками</title>
+    <style>
+        .tab__navigation {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            background-color: #f1f1f1;
+            border: 1px solid #ddd;
+            border-bottom: none;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        .tab_active {
+            background-color: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+
+        .tab__contents {
+            border: 1px solid #ddd;
+            padding: 20px;
+        }
+
+        .tab__content {
+            display: none;
+        }
+
+        .tab__content_active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="tab__navigation">
+        <div class="tab tab_active">Главная</div>
+        <div class="tab">Обо мне</div>
+        <div class="tab">Контакты</div>
+    </div>
+    <div class="tab__contents">
+        <div class="tab__content tab__content_active">
+            <h2>Главная</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem facilis, animi provident sint. Incidunt ea nostrum, nam nulla cupiditate consectetur, alias et laborum. Porro officia laborum. Velit placeat ipsa quae.</p>
+            <p>Alias rerum reprehenderit minima error, sit facere. Nulla ipsa doloremque qui libero perspiciatis doloribus dicimus ad optio saepe cum magnam minus, voluptates, doloremque, voluptas. Quisquam, voluptatum. Magni delectus laborum laboriosam dicta quibusdam, culpa atque voluptatibus totam nisi vero iure expedita beatae blanditiis iure labore voluptas perspiciatis minima officia nam, necessitatibus molestiae veniam consequuntur? Praesentium, eligendi, nihil!</p>
+        </div>
+        <div class="tab__content">
+            <h2>Обо мне</h2>
+            <p>Здесь информация обо мне.</p>
+        </div>
+        <div class="tab__content">
+            <h2>Контакты</h2>
+            <p>Мои контакты: email@example.com</p>
+        </div>
+    </div>
+    <script src="task.js"></script>
+</body>
+</html>

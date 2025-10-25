@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра на скорость печати</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .game-container {
+            margin: 0 auto;
+            width: 500px;
+        }
+        .phrase {
+            font-size: 24px;
+            margin: 20px 0;
+            min-height: 30px;
+            letter-spacing: 2px;
+        }
+        .correct-symbol {
+            color: green;
+        }
+        .stats {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="game-container">
+        <div class="stats">
+            <div>Правильно введённых слов: <span id="correct">0</span></div>
+            <div>Неправильно введённых слов: <span id="incorrect">0</span></div>
+        </div>
+        <div class="phrase" id="phrase"></div>
+    </div>
+    <script src="task.js"></script>
+</body>
+</html>
